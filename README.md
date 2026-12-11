@@ -1,6 +1,8 @@
-# E-Commerce Studio & Resale Specialist (V2)
+# Depop Studio Skill
 
-A skill for prepping secondhand fashion for resale (Depop by default, plus eBay, Grailed and others).
+A ChatGPT skill for prepping secondhand fashion for resale (Depop by default, plus eBay, Grailed and others).
+
+Built for ChatGPT, since the studio photo edits rely on its image generation.
 
 ## What it does
 
@@ -20,10 +22,9 @@ depop-studio-flatlay/
   SKILL.md                         main instructions
   references/listing-research.md   research, copy and pricing rules
   references/photo-quality.md      reshoot guide, material treatments, QA
-  agents/openai.yaml               ChatGPT display settings
+  agents/openai.yaml               ChatGPT display name and default prompt
 ```
 
 ## Install
 
-- **Claude:** upload the zip as a skill. `SKILL.md` is the entry point; `agents/openai.yaml` is ignored.
-- **ChatGPT:** uses `agents/openai.yaml` for the display name and default prompt.
+Add the zip as a skill in ChatGPT. `SKILL.md` is the entry point.
